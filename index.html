@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devansh Jani — Full-Stack Engineer &amp; AI Systems Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Devansh Jani — Full-Stack Developer & AI Systems Engineer (B.Tech CSE, Karnavati University). Building Voltara, shipping with Obsidian Studioz, and engineering production web & agentic AI systems."
+  />
+  <meta name="author" content="Devansh Jani" />
+  <meta property="og:title" content="Devansh Jani — Full-Stack Engineer &amp; AI Systems Developer" />
+  <meta
+    property="og:description"
+    content="Full-time ready Full-Stack & AI Engineer. Explore Voltara, Obsidian Studioz, Sentinel AI, InstaPulse AI, QueryCraft, Adhikar AI, and more."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Devansh Jani home">
+        <span class="brand-mark" aria-hidden="true">DJ</span>
+        <span class="brand-text">
+          <strong>Devansh Jani</strong>
+          <small>Full-Stack &amp; AI Engineer</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#ventures" class="nav-link">Voltara &amp; Studio</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">3D Stack</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger hide-mobile"
+          id="cmdPaletteBtn"
+          aria-label="Open quick command palette"
+          title="Quick Navigate (Ctrl+K)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span>Quick Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-sm btn-outline hide-mobile"
+          id="printResumeBtn"
+          title="Print or save resume view"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Resume PDF</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#ventures" class="mobile-nav-link">Voltara &amp; Obsidian Studioz</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#skills" class="mobile-nav-link">3D Tech Stack</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-outline btn-full" id="mobilePrintBtn">
+          Print / Save Resume View
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Interactive 3D Canvas -->
+    <section class="hero section" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <canvas class="hero-3d-canvas" id="hero3dCanvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient-orb hero-ambient-orb--cyan" aria-hidden="true"></div>
+      <div class="hero-ambient-orb hero-ambient-orb--volt" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pills">
+            <span class="status-pill status-pill--ready">
+              <span class="ready-dot" aria-hidden="true"></span>
+              Open to Full-Time Engineering Roles
+            </span>
+            <span class="status-pill status-pill--volt">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Building: <strong>Voltara</strong>
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Devansh Jani</span>.
+            <span class="hero-subtitle-line">Full-Stack Engineer crafting scalable web &amp; AI systems.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Shipping production-grade software from Gandhinagar, India &mdash; merging high-throughput APIs,
+            modern TypeScript interfaces, and agentic AI workflows while building products with
+            <a href="https://obsidianstudioz.com" target="_blank" rel="noopener noreferrer" class="inline-accent-link">Obsidian Studioz</a>
+            and pursuing B.Tech CSE at <strong>Karnavati University</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Engineering Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Hire / Collaborate</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social profiles">
+            <a
+              href="https://github.com/djman323"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="GitHub profile djman323"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.79 1.06.79 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/devansh-jani2006/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="LinkedIn profile devansh-jani2006"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://obsidianstudioz.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="Obsidian Studioz website"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span>Obsidian Studioz</span>
+            </a>
+
+            <a
+              href="mailto:devansjani@gmail.com"
+              class="social-chip"
+              aria-label="Email devansjani@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>devansjani@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3D Depth Developer Telemetry Card -->
+        <aside class="hero-card tilt-card reveal" data-tilt aria-label="Developer overview card">
+          <div class="tilt-glare" aria-hidden="true"></div>
+          <div class="hero-card-header depth-layer-1">
+            <div class="avatar-wrap">
+              <img
+                src="https://avatars.githubusercontent.com/u/79559686?v=4"
+                alt="Devansh Jani avatar"
+                class="avatar-img"
+                id="heroAvatar"
+                loading="eager"
+              />
+              <span class="avatar-fallback" aria-hidden="true">DJ</span>
+            </div>
+            <div>
+              <h2 class="hero-card-name">Devansh Jani</h2>
+              <p class="hero-card-handle">@djman323 &middot; Full-Stack Engineer</p>
+            </div>
+            <span class="live-badge" id="ghLiveBadge">GitHub Synced</span>
+          </div>
+
+          <!-- Interactive Code / Status Tabs -->
+          <div class="terminal-window depth-layer-2">
+            <div class="terminal-topbar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="terminal-tabs" role="tablist" aria-label="Developer snapshot tabs">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="profile">
+                  engineer.json
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="voltara">
+                  voltara.status
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="stack">
+                  stack.config
+                </button>
+              </div>
+            </div>
+            <div class="terminal-body" id="terminalBody" tabindex="0">
+              <pre class="code-block"><code>{
+  "engineer": "Devansh Jani",
+  "role": "Full-Stack & AI Systems Developer",
+  "education": "B.Tech CSE — Karnavati University",
+  "diploma": "VPMP Polytechnic (9.33 CGPA)",
+  "studio": "Obsidian Studioz",
+  "current_project": "Voltara"
+}</code></pre>
+            </div>
+          </div>
+
+          <div class="hero-metrics depth-layer-1">
+            <div class="metric-item">
+              <span class="metric-value" id="repoCountMetric" data-count-target="16" data-count-suffix="+">16+</span>
+              <span class="metric-label">Public Repos</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-count-target="9.33" data-count-decimals="2">9.33</span>
+              <span class="metric-label">Diploma CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">Production</span>
+              <span class="metric-label">Web &amp; AI Focus</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Engineering Capabilities Strip -->
+    <section class="capabilities-strip" aria-label="Core engineering competencies">
+      <div class="container capabilities-grid">
+        <div class="cap-item">
+          <span class="cap-code">01</span>
+          <div>
+            <strong>End-to-End Architecture</strong>
+            <span>React / Next.js / Angular &rarr; FastAPI / Node.js &rarr; PostgreSQL</span>
+          </div>
+        </div>
+        <div class="cap-item">
+          <span class="cap-code">02</span>
+          <div>
+            <strong>Production Agentic AI</strong>
+            <span>LangGraph StateGraphs, Hybrid FAISS+BM25 RAG &amp; Gemini</span>
+          </div>
+        </div>
+        <div class="cap-item">
+          <span class="cap-code">03</span>
+          <div>
+            <strong>High-Velocity Delivery</strong>
+            <span>Obsidian Studioz Craft &middot; Active Build: Voltara</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / ENGINEERING PROFILE</span>
+          <h2 class="section-title">Built for full-time impact across stack &amp; intelligence.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p>
+              I&rsquo;m a <strong>Full-Stack Developer &amp; AI Systems Engineer</strong> passionate about shipping
+              high-performance applications that deliver measurable speed, reliability, and intuitive user experiences.
+              I focus on bridging practical artificial intelligence with battle-tested software engineering.
+            </p>
+            <p>
+              With a <strong>9.33 CGPA Diploma in Computer Science from VPMP Polytechnic</strong> and ongoing
+              <strong>B.Tech CSE studies at Karnavati University (UIT)</strong>, my technical foundation spans
+              computer engineering, system design, data structures, and scalable database architecture across
+              PostgreSQL, MongoDB, MySQL, and Firebase.
+            </p>
+            <p>
+              Whether architecting asynchronous multi-agent workflows in <strong>FastAPI &amp; LangGraph</strong>,
+              engineering WebAssembly SQL workbenches, or crafting refined interactive interfaces alongside
+              <strong>Obsidian Studioz</strong>, I bring full-time engineering discipline from concept to cloud deployment.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card tilt-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h3>Full-Stack Systems &amp; APIs</h3>
+                <p>Type-safe Next.js, React, Angular, Node.js, Express, and FastAPI architectures built for scale.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card tilt-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                  <path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4h8z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Agentic AI &amp; Hybrid RAG</h3>
+                <p>Multi-step LangGraph pipelines, Google Gemini integrations, FAISS + BM25 search, and local LLMs.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card tilt-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Database Performance &amp; Design</h3>
+                <p>Schema optimization, Prisma ORM, SQL.js WebAssembly engines, and multi-database reliability.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Project (Voltara) & Obsidian Studioz Spotlight with 3D Isometric Graphics -->
+    <section class="section section-alt" id="ventures">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / CURRENT BUILD &amp; STUDIO COLLECTIVE</span>
+          <h2 class="section-title">Flagship engineering &amp; digital craft.</h2>
+          <p class="section-subtitle">
+            Dedicated spotlight on my active project <strong>Voltara</strong> and creative product engineering with <strong>Obsidian Studioz</strong>.
+          </p>
+        </div>
+
+        <div class="ventures-grid">
+          <!-- Voltara 3D Isometric Card -->
+          <article class="venture-card venture-card--voltara tilt-card reveal" data-tilt>
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="venture-top">
+              <span class="badge badge-volt">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Current Project &middot; Active Build
+              </span>
+              <span class="venture-year">2026</span>
+            </div>
+
+            <!-- Custom 3D Isometric Core Graphic -->
+            <div class="venture-visual-stage" aria-hidden="true">
+              <svg class="iso-svg iso-svg--volt" viewBox="0 0 360 150" fill="none">
+                <defs>
+                  <linearGradient id="voltFaceTop" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45" />
+                  </linearGradient>
+                  <linearGradient id="voltFaceLeft" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55" />
+                    <stop offset="100%" stop-color="#78350f" stop-opacity="0.2" />
+                  </linearGradient>
+                  <linearGradient id="voltFaceRight" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#083344" stop-opacity="0.2" />
+                  </linearGradient>
+                </defs>
+                <!-- Isometric floor grid -->
+                <path d="M30 95 L180 25 L330 95 L180 145 Z" stroke="rgba(245,158,11,0.2)" stroke-width="1" />
+                <path d="M80 95 L180 48 L280 95 L180 130 Z" stroke="rgba(34,211,238,0.22)" stroke-width="1" stroke-dasharray="4 4" />
+                <!-- Circuit pulses -->
+                <path class="circuit-trace" d="M45 95 L125 95 M235 95 L315 95" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="45" cy="95" r="3" fill="#22d3ee" />
+                <circle cx="315" cy="95" r="3" fill="#fbbf24" />
+                <!-- Floating 3D Isometric Cube Stack -->
+                <g class="iso-float-group">
+                  <!-- Lower platform -->
+                  <polygon points="180,76 232,98 180,120 128,98" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="1.2" />
+                  <!-- Main 3D cube -->
+                  <polygon points="180,26 220,44 180,62 140,44" fill="url(#voltFaceTop)" stroke="#fde68a" stroke-width="1.2" />
+                  <polygon points="140,44 180,62 180,100 140,82" fill="url(#voltFaceLeft)" stroke="#f59e0b" stroke-width="1.2" />
+                  <polygon points="220,44 180,62 180,100 220,82" fill="url(#voltFaceRight)" stroke="#22d3ee" stroke-width="1.2" />
+                  <!-- Volt lightning glyph -->
+                  <polygon points="183,35 171,48 179,48 176,58 189,45 181,45" fill="#09090b" opacity="0.85" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="venture-title-row">
+              <div class="venture-emblem venture-emblem--volt" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h3>Voltara</h3>
+                <p class="venture-tagline">Next-Generation Full-Stack &amp; Intelligent Systems Initiative</p>
+              </div>
+            </div>
+
+            <p class="venture-desc">
+              <strong>Voltara</strong> is my current primary engineering project in active development &mdash; uniting
+              modular full-stack architecture, low-latency UI responsiveness, and practical AI orchestration into a
+              production-minded software product.
+            </p>
+
+            <!-- Interactive Build Phase Indicator -->
+            <div class="build-roadmap" aria-label="Voltara development phases">
+              <div class="roadmap-step is-done">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span>Architecture</span>
+              </div>
+              <div class="roadmap-step is-active">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span>Core Build</span>
+              </div>
+              <div class="roadmap-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span>Polish &amp; QA</span>
+              </div>
+              <div class="roadmap-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span>Launch</span>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tech-tag">Active Development</span>
+              <span class="tech-tag">Full-Stack Architecture</span>
+              <span class="tech-tag">AI-Ready Workflows</span>
+              <span class="tech-tag">Performance UI</span>
+            </div>
+
+            <div class="venture-actions">
+              <a href="#contact" class="btn btn-sm btn-primary">Request Early Preview</a>
+              <a href="https://github.com/djman323" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                Follow on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Obsidian Studioz 3D Prism Card -->
+          <article class="venture-card venture-card--obsidian tilt-card reveal" data-tilt>
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="venture-top">
+              <span class="badge badge-obsidian">Digital Design &amp; Engineering Studio</span>
+              <span class="venture-year">Collective</span>
+            </div>
+
+            <!-- Custom 3D Isometric Layered Prism Graphic -->
+            <div class="venture-visual-stage" aria-hidden="true">
+              <svg class="iso-svg iso-svg--obsidian" viewBox="0 0 360 150" fill="none">
+                <defs>
+                  <linearGradient id="obsLayerTop" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85" />
+                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35" />
+                  </linearGradient>
+                  <linearGradient id="obsLayerMid" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#1e293b" stop-opacity="0.6" />
+                  </linearGradient>
+                </defs>
+                <!-- Orbit rings -->
+                <ellipse cx="180" cy="80" rx="125" ry="42" stroke="rgba(34,211,238,0.22)" stroke-width="1" />
+                <ellipse cx="180" cy="80" rx="88" ry="28" stroke="rgba(34,211,238,0.35)" stroke-width="1" stroke-dasharray="5 4" />
+                <!-- 3D Stacked Studio Plane Layers -->
+                <g class="iso-float-group-delayed">
+                  <polygon points="180,86 248,112 180,136 112,112" fill="rgba(15,23,42,0.75)" stroke="rgba(34,211,238,0.45)" stroke-width="1.2" />
+                  <polygon points="180,58 242,82 180,106 118,82" fill="url(#obsLayerMid)" stroke="#38bdf8" stroke-width="1.3" />
+                  <polygon points="180,26 234,48 180,70 126,48" fill="url(#obsLayerTop)" stroke="#a5f3fc" stroke-width="1.4" />
+                </g>
+                <!-- Orbiting accent nodes -->
+                <circle cx="62" cy="80" r="4" fill="#22d3ee" />
+                <circle cx="298" cy="80" r="4" fill="#f59e0b" />
+              </svg>
+            </div>
+
+            <div class="venture-title-row">
+              <div class="venture-emblem venture-emblem--obsidian" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Obsidian Studioz</h3>
+                <p class="venture-tagline">Crafting digital products, developer tools &amp; interactive web experiences</p>
+              </div>
+            </div>
+
+            <p class="venture-desc">
+              Part of the engineering &amp; creative ecosystem behind <strong>Obsidian Studioz</strong> &mdash; a digital studio
+              focused on precision web applications, mobile apps, interactive developer tools, and visual craft.
+              Contributed on GitHub to studio creations such as <strong>AlgoDoodle</strong>, alongside an ecosystem featuring
+              <em>CircuitSIM</em>, <em>mongui</em>, <em>blazekit</em>, <em>kontra</em>, and <em>knot</em>.
+            </p>
+
+            <div class="studio-creations">
+              <a href="https://algodoodle.vercel.app/" target="_blank" rel="noopener noreferrer" class="mini-creation">
+                <strong>AlgoDoodle</strong>
+                <span>Interactive DSA Visualizer</span>
+              </a>
+              <a href="https://circuit-sim.vercel.app/" target="_blank" rel="noopener noreferrer" class="mini-creation">
+                <strong>CircuitSIM</strong>
+                <span>8085 Microprocessor Sim</span>
+              </a>
+              <a href="https://mongui.vercel.app/" target="_blank" rel="noopener noreferrer" class="mini-creation">
+                <strong>mongui</strong>
+                <span>Mongoose Schema Studio</span>
+              </a>
+              <a href="https://blaze-kit.vercel.app/" target="_blank" rel="noopener noreferrer" class="mini-creation">
+                <strong>blazekit</strong>
+                <span>Full-Stack Codegen</span>
+              </a>
+            </div>
+
+            <div class="venture-actions">
+              <a
+                href="https://obsidianstudioz.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                Visit obsidianstudioz.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/parv141206/algodoodle"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-outline"
+              >
+                AlgoDoodle Repo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / SHIPPED ENGINEERING WORK</span>
+          <h2 class="section-title">Production projects from GitHub &amp; Resume.</h2>
+          <p class="section-subtitle">
+            Real repositories from <a href="https://github.com/djman323" target="_blank" rel="noopener noreferrer" class="inline-accent-link">github.com/djman323</a>
+            and resume highlights &mdash; click any card&rsquo;s <strong>Details</strong> button for its system architecture pipeline.
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="projects-toolbar reveal">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Agents</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack Web</button>
+            <button type="button" class="filter-btn" data-filter="tools">Dev Tools &amp; Utilities</button>
+            <button type="button" class="filter-btn" data-filter="data">Data &amp; Python</button>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="projectSearch"
+              placeholder="Search projects or stack (Gemini, SQL)..."
+              aria-label="Search projects"
+            />
+          </div>
+        </div>
+
+        <!-- Dynamic Project Cards Grid -->
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+
+        <p class="empty-state" id="projectsEmpty" hidden>
+          No projects match that filter/search. <button type="button" class="inline-reset-btn" id="resetFiltersBtn">Reset filters</button>
+        </p>
+
+        <div class="projects-footer-cta reveal">
+          <a
+            href="https://github.com/djman323?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            View All Repositories on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Interactive Tech Sphere & Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / 3D TECH STACK &amp; ARSENAL</span>
+          <h2 class="section-title">Interactive stack sphere &amp; core tooling.</h2>
+          <p class="section-subtitle">
+            Drag or hover the interactive 3D tech globe, or filter every language, framework, AI tool, and database below.
+          </p>
+        </div>
+
+        <div class="skills-showcase reveal">
+          <!-- Interactive 3D Tech Sphere Stage -->
+          <div class="sphere-panel">
+            <div class="sphere-header">
+              <span class="badge badge-obsidian">3D Interactive Globe</span>
+              <span class="sphere-hint">Move cursor / drag to orbit</span>
+            </div>
+            <div class="sphere-canvas-wrap">
+              <canvas id="skills3dCanvas" aria-label="Interactive 3D visualization of Devansh Jani's technology stack"></canvas>
+            </div>
+            <div class="sphere-readout" id="sphereReadout">
+              <strong>Hover or click any orbiting skill</strong> &mdash; filter by category on the right.
+            </div>
+          </div>
+
+          <!-- Filterable Skills Matrix -->
+          <div class="skills-matrix-wrap">
+            <div class="skills-tabs" role="tablist" aria-label="Skill categories">
+              <button type="button" class="skill-tab active" role="tab" aria-selected="true" data-skill-cat="all">All Stack</button>
+              <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-cat="languages">Languages</button>
+              <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-cat="frontend">Frontend &amp; UI</button>
+              <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-cat="backend">Backend &amp; APIs</button>
+              <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-cat="ai">AI &amp; ML</button>
+              <button type="button" class="skill-tab" role="tab" aria-selected="false" data-skill-cat="databases">Databases &amp; Tools</button>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Journey Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / EDUCATION &amp; MILESTONES</span>
+          <h2 class="section-title">Academic foundation &amp; technical trajectory.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-current" aria-hidden="true"></div>
+            <div class="timeline-card tilt-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="timeline-meta">
+                <span class="badge badge-volt">Pursuing</span>
+                <span class="timeline-place">Karnavati University (UIT) &middot; Gandhinagar, Gujarat</span>
+              </div>
+              <h3>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+              <p>
+                Advancing core computer science, software architecture, AI/ML engineering, and full-stack product
+                delivery. Built <strong>LearnKU</strong>, an open-access study resource portal tailored specifically for
+                Karnavati University UIT students across departments and semesters.
+              </p>
+              <div class="tag-row">
+                <span class="tech-tag">B.Tech CSE</span>
+                <span class="tech-tag">AI &amp; Agentic Systems</span>
+                <span class="tech-tag">Full-Stack Engineering</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card tilt-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="timeline-meta">
+                <span class="badge badge-obsidian">Completed &middot; 9.33 CGPA</span>
+                <span class="timeline-place">VPMP Polytechnic &middot; Gandhinagar, Gujarat</span>
+              </div>
+              <h3>Diploma in Computer Science</h3>
+              <p>
+                Graduated with a <strong>9.33 CGPA</strong>, establishing a strong engineering base in computer systems,
+                system design, data structures, and scalable database management. Focused on developing web applications
+                that are both technically robust and intuitive to use.
+              </p>
+              <div class="tag-row">
+                <span class="tech-tag">9.33 CGPA</span>
+                <span class="tech-tag">Data Structures</span>
+                <span class="tech-tag">System Design</span>
+                <span class="tech-tag">Database Management</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / GET IN TOUCH</span>
+          <h2 class="section-title">Let&rsquo;s build &amp; ship together.</h2>
+          <p class="section-subtitle">
+            Available for full-time developer roles, product engineering collaborations, Obsidian Studioz projects, and Voltara conversations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-intro">
+              Reach out directly via email, phone, or connect across GitHub and LinkedIn.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-row-label">Email</span>
+                <div class="contact-row-value">
+                  <a href="mailto:devansjani@gmail.com">devansjani@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="devansjani@gmail.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">Phone</span>
+                <div class="contact-row-value">
+                  <a href="tel:+917383682408">+91 73836 82408</a>
+                  <button type="button" class="copy-btn" data-copy="+91 73836 82408" aria-label="Copy phone number">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">Location</span>
+                <div class="contact-row-value">
+                  <span>Gandhinagar, Gujarat, India</span>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">Profiles</span>
+                <div class="contact-links">
+                  <a href="https://github.com/djman323" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://www.linkedin.com/in/devansh-jani2006/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <a href="https://obsidianstudioz.com" target="_blank" rel="noopener noreferrer">Obsidian Studioz</a>
+                  <a href="https://instagram.com/devansh_6659" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-card reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Aarav Patel" required />
+            </div>
+
+            <div class="form-row">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-row">
+              <label for="senderTopic">Topic</label>
+              <select id="senderTopic" name="topic">
+                <option value="Full-Time Engineering Role">Full-Time Engineering Role</option>
+                <option value="Full-Stack / AI Collaboration">Full-Stack / AI Collaboration</option>
+                <option value="Voltara Early Preview">Voltara Early Preview</option>
+                <option value="Obsidian Studioz Project">Obsidian Studioz Project</option>
+                <option value="General Hello">General Hello</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about the role, architecture, or project..." required></textarea>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Compose Email to Devansh</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Devansh Jani</strong> &middot; Full-Stack &amp; AI Engineer &middot; Karnavati University B.Tech CSE &middot; Gandhinagar, Gujarat
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/djman323" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/devansh-jani2006/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://obsidianstudioz.com" target="_blank" rel="noopener noreferrer">Obsidian Studioz</a>
+        <a href="#hero">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Developer Command Palette (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmdModal" hidden role="dialog" aria-modal="true" aria-label="Quick command palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="search"
+          id="cmdInput"
+          placeholder="Jump to section, project, or action (e.g. Voltara, Sentinel, Theme)..."
+          aria-label="Command palette search"
+        />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
