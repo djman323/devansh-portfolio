@@ -83,19 +83,20 @@
           </svg>
         </button>
 
-        <button
-          type="button"
+        <a
+          href="./Devansh_Jani_Resume.pdf"
+          download="Devansh_Jani_Resume.pdf"
           class="btn btn-sm btn-outline hide-mobile"
-          id="printResumeBtn"
-          title="Print or save resume view"
+          id="downloadResumeBtn"
+          title="Download Devansh Jani Resume PDF"
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M6 9V2h12v7"></path>
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-            <rect x="6" y="14" width="12" height="8"></rect>
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           <span>Resume PDF</span>
-        </button>
+        </a>
 
         <button
           type="button"
@@ -125,9 +126,14 @@
         <a href="#contact" class="mobile-nav-link">Contact</a>
       </nav>
       <div class="mobile-drawer-footer">
-        <button type="button" class="btn btn-outline btn-full" id="mobilePrintBtn">
-          Print / Save Resume View
-        </button>
+        <a
+          href="./Devansh_Jani_Resume.pdf"
+          download="Devansh_Jani_Resume.pdf"
+          class="btn btn-outline btn-full"
+          id="mobileDownloadResumeBtn"
+        >
+          Download Resume PDF
+        </a>
       </div>
     </div>
   </header>
@@ -145,7 +151,10 @@
           <div class="status-pills">
             <span class="status-pill status-pill--ready">
               <span class="ready-dot" aria-hidden="true"></span>
-              Open to Full-Time Engineering Roles
+              Open to Full-Time Roles
+            </span>
+            <span class="status-pill">
+              CEO @ <strong>Obsidian Studioz</strong>
             </span>
             <span class="status-pill status-pill--volt">
               <span class="pulse-dot" aria-hidden="true"></span>
@@ -155,14 +164,13 @@
 
           <h1 class="hero-title">
             Hi, I&rsquo;m <span class="gradient-text">Devansh Jani</span>.
-            <span class="hero-subtitle-line">Full-Stack Engineer crafting scalable web &amp; AI systems.</span>
+            <span class="hero-subtitle-line">Full-Stack Engineer &amp; AI Systems Builder.</span>
           </h1>
 
           <p class="hero-lead">
-            Shipping production-grade software from Gandhinagar, India &mdash; merging high-throughput APIs,
-            modern TypeScript interfaces, and agentic AI workflows while building products with
-            <a href="https://obsidianstudioz.com" target="_blank" rel="noopener noreferrer" class="inline-accent-link">Obsidian Studioz</a>
-            and pursuing B.Tech CSE at <strong>Karnavati University</strong>.
+            <strong>CEO of <a href="https://obsidianstudioz.com" target="_blank" rel="noopener noreferrer" class="inline-accent-link">Obsidian Studioz</a></strong>
+            &amp; B.Tech CSE engineer at <strong>Karnavati University</strong> &mdash; shipping scalable web platforms,
+            cloud infrastructure (GCP, AWS, Supabase), and multi-agent AI workflows with Agno, Google ADK, and LangGraph.
           </p>
 
           <div class="hero-cta-group">
@@ -247,7 +255,7 @@
             </div>
             <div>
               <h2 class="hero-card-name">Devansh Jani</h2>
-              <p class="hero-card-handle">@djman323 &middot; Full-Stack Engineer</p>
+              <p class="hero-card-handle">@djman323 &middot; CEO, Obsidian Studioz</p>
             </div>
             <span class="live-badge" id="ghLiveBadge">GitHub Synced</span>
           </div>
@@ -273,10 +281,9 @@
             <div class="terminal-body" id="terminalBody" tabindex="0">
               <pre class="code-block"><code>{
   "engineer": "Devansh Jani",
-  "role": "Full-Stack & AI Systems Developer",
+  "role": "CEO, Obsidian Studioz | Full-Stack & AI Engineer",
   "education": "B.Tech CSE — Karnavati University",
   "diploma": "VPMP Polytechnic (9.33 CGPA)",
-  "studio": "Obsidian Studioz",
   "current_project": "Voltara"
 }</code></pre>
             </div>
@@ -307,21 +314,21 @@
           <span class="cap-code">01</span>
           <div>
             <strong>End-to-End Architecture</strong>
-            <span>React / Next.js / Angular &rarr; FastAPI / Node.js &rarr; PostgreSQL</span>
+            <span>React / Next.js / Angular &rarr; FastAPI / Node.js &rarr; Supabase &amp; PostgreSQL</span>
           </div>
         </div>
         <div class="cap-item">
           <span class="cap-code">02</span>
           <div>
-            <strong>Production Agentic AI</strong>
-            <span>LangGraph StateGraphs, Hybrid FAISS+BM25 RAG &amp; Gemini</span>
+            <strong>Agentic AI &amp; SDKs</strong>
+            <span>Agno Framework, Google ADK, LangGraph, Gemini &amp; Hybrid RAG</span>
           </div>
         </div>
         <div class="cap-item">
           <span class="cap-code">03</span>
           <div>
-            <strong>High-Velocity Delivery</strong>
-            <span>Obsidian Studioz Craft &middot; Active Build: Voltara</span>
+            <strong>Cloud &amp; Studio Leadership</strong>
+            <span>GCP, AWS &amp; Vercel &middot; CEO of Obsidian Studioz &middot; Voltara</span>
           </div>
         </div>
       </div>
@@ -349,9 +356,9 @@
               PostgreSQL, MongoDB, MySQL, and Firebase.
             </p>
             <p>
-              Whether architecting asynchronous multi-agent workflows in <strong>FastAPI &amp; LangGraph</strong>,
-              engineering WebAssembly SQL workbenches, or crafting refined interactive interfaces alongside
-              <strong>Obsidian Studioz</strong>, I bring full-time engineering discipline from concept to cloud deployment.
+              Whether architecting asynchronous multi-agent workflows with <strong>Agno, Google ADK &amp; LangGraph</strong>,
+              deploying cloud backends across <strong>GCP, AWS &amp; Supabase</strong>, or leading product engineering as
+              <strong>CEO of Obsidian Studioz</strong>, I bring full-time engineering discipline from concept to cloud launch.
             </p>
           </div>
 
@@ -364,8 +371,8 @@
                 </svg>
               </div>
               <div>
-                <h3>Full-Stack Systems &amp; APIs</h3>
-                <p>Type-safe Next.js, React, Angular, Node.js, Express, and FastAPI architectures built for scale.</p>
+                <h3>Full-Stack Systems &amp; SDKs</h3>
+                <p>Type-safe Next.js, React, Angular, Node.js, Express, FastAPI, and custom AI/cloud SDK integrations.</p>
               </div>
             </article>
 
@@ -379,7 +386,7 @@
               </div>
               <div>
                 <h3>Agentic AI &amp; Hybrid RAG</h3>
-                <p>Multi-step LangGraph pipelines, Google Gemini integrations, FAISS + BM25 search, and local LLMs.</p>
+                <p>Autonomous multi-agent pipelines using Agno, Google ADK, LangGraph, Gemini, and FAISS + BM25 search.</p>
               </div>
             </article>
 
@@ -393,8 +400,8 @@
                 </svg>
               </div>
               <div>
-                <h3>Database Performance &amp; Design</h3>
-                <p>Schema optimization, Prisma ORM, SQL.js WebAssembly engines, and multi-database reliability.</p>
+                <h3>Cloud Infrastructure &amp; Databases</h3>
+                <p>Scalable deployments across GCP, AWS, Vercel, Supabase, PostgreSQL, MongoDB, MySQL, and Firebase.</p>
               </div>
             </article>
           </div>
@@ -520,8 +527,8 @@
           <article class="venture-card venture-card--obsidian tilt-card reveal" data-tilt>
             <div class="tilt-glare" aria-hidden="true"></div>
             <div class="venture-top">
-              <span class="badge badge-obsidian">Digital Design &amp; Engineering Studio</span>
-              <span class="venture-year">Collective</span>
+              <span class="badge badge-obsidian">CEO &middot; Digital Design &amp; Engineering Studio</span>
+              <span class="venture-year">Leadership</span>
             </div>
 
             <!-- Custom 3D Isometric Layered Prism Graphic -->
@@ -562,15 +569,15 @@
               </div>
               <div>
                 <h3>Obsidian Studioz</h3>
-                <p class="venture-tagline">Crafting digital products, developer tools &amp; interactive web experiences</p>
+                <p class="venture-tagline">CEO &mdash; Crafting digital products, developer tools &amp; interactive web experiences</p>
               </div>
             </div>
 
             <p class="venture-desc">
-              Part of the engineering &amp; creative ecosystem behind <strong>Obsidian Studioz</strong> &mdash; a digital studio
-              focused on precision web applications, mobile apps, interactive developer tools, and visual craft.
-              Contributed on GitHub to studio creations such as <strong>AlgoDoodle</strong>, alongside an ecosystem featuring
-              <em>CircuitSIM</em>, <em>mongui</em>, <em>blazekit</em>, <em>kontra</em>, and <em>knot</em>.
+              Serving as <strong>CEO of Obsidian Studioz</strong>, leading studio engineering and product craft across
+              precision web applications, mobile apps, and interactive developer tools. Contributed on GitHub to studio
+              creations such as <strong>AlgoDoodle</strong>, alongside an ecosystem featuring <em>CircuitSIM</em>,
+              <em>mongui</em>, <em>blazekit</em>, <em>kontra</em>, and <em>knot</em>.
             </p>
 
             <div class="studio-creations">

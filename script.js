@@ -190,14 +190,20 @@
     { name: "Streamlit", category: "backend", catLabel: "Backend", context: "Rapid Python web apps (Easefer)" },
     { name: "Meta Graph API", category: "backend", catLabel: "API", context: "OAuth 2.0 & creator insights (InstaPulse)" },
 
+    { name: "Agno Framework", category: "ai", catLabel: "Agentic AI", context: "Multi-agent orchestration & tool-calling systems" },
+    { name: "Google ADK", category: "ai", catLabel: "Agentic AI", context: "Google Agent Development Kit workflows" },
     { name: "Google Gemini API", category: "ai", catLabel: "AI / LLM", context: "Content engines, RAG & reasoning flows" },
+    { name: "AI & Cloud SDKs", category: "ai", catLabel: "SDK", context: "GenAI SDKs, Meta Graph & cloud integrations" },
     { name: "LangGraph & LangChain", category: "ai", catLabel: "Agentic AI", context: "Stateful multi-step agent graphs" },
     { name: "FAISS & BM25 RAG", category: "ai", catLabel: "Retrieval", context: "Hybrid dense + sparse legal search" },
     { name: "Ollama (Local LLMs)", category: "ai", catLabel: "Local AI", context: "Offline private model inference" },
     { name: "TensorFlow & PyTorch", category: "ai", catLabel: "ML", context: "Deep learning experimentation & models" },
     { name: "OpenCV", category: "ai", catLabel: "Vision", context: "Computer vision utilities & processing" },
 
+    { name: "Supabase", category: "databases", catLabel: "BaaS / DB", context: "Managed Postgres, Auth & realtime APIs" },
     { name: "PostgreSQL", category: "databases", catLabel: "Database", context: "Scalable relational schemas & QueryCraft" },
+    { name: "GCP (Google Cloud)", category: "databases", catLabel: "Cloud", context: "Cloud infrastructure, APIs & AI deployment" },
+    { name: "AWS", category: "databases", catLabel: "Cloud", context: "Cloud compute, storage & scalable hosting" },
     { name: "MongoDB", category: "databases", catLabel: "Database", context: "Document models & full-stack apps" },
     { name: "MySQL", category: "databases", catLabel: "Database", context: "Structured SQL databases & coursework" },
     { name: "Firebase", category: "databases", catLabel: "BaaS", context: "Realtime data & cloud app integration" },
@@ -209,12 +215,12 @@
     profile: [
       '{',
       '  "engineer": "Devansh Jani",',
-      '  "role": "Full-Stack & AI Systems Developer",',
+      '  "role": "CEO, Obsidian Studioz | Full-Stack & AI",',
       '  "education": {',
       '    "current": "B.Tech CSE — Karnavati University (UIT)",',
       '    "diploma": "VPMP Polytechnic (9.33 CGPA)"',
       '  },',
-      '  "collective": "Obsidian Studioz",',
+      '  "cloud": ["GCP", "AWS", "Supabase", "Vercel"],',
       '  "current_project": "Voltara"',
       '}'
     ].join("\n"),
@@ -229,12 +235,11 @@
     ].join("\n"),
     stack: [
       'export DEV_STACK=(',
-      '  "TypeScript" "JavaScript" "Python" "SQL" "C++"',
-      '  "Next.js" "React" "Angular" "Node.js" "FastAPI"',
-      '  "PostgreSQL" "MongoDB" "MySQL" "Firebase"',
-      '  "Google Gemini" "LangGraph" "FAISS RAG"',
+      '  "TypeScript" "Python" "Next.js" "React" "FastAPI"',
+      '  "Agno" "Google ADK" "LangGraph" "AI SDKs"',
+      '  "GCP" "AWS" "Supabase" "PostgreSQL" "MongoDB"',
       ')',
-      '# Shipped with Obsidian Studioz & @djman323'
+      '# CEO @ Obsidian Studioz | @djman323'
     ].join("\n")
   };
 
@@ -491,6 +496,12 @@
       { label: "Python", cat: "languages", highlight: "Python" },
       { label: "Next.js", cat: "frontend", highlight: "Next.js" },
       { label: "React", cat: "frontend", highlight: "React" },
+      { label: "Agno", cat: "ai", highlight: "Agno Framework" },
+      { label: "Google ADK", cat: "ai", highlight: "Google ADK" },
+      { label: "AI SDKs", cat: "ai", highlight: "AI & Cloud SDKs" },
+      { label: "Supabase", cat: "databases", highlight: "Supabase" },
+      { label: "GCP", cat: "databases", highlight: "GCP (Google Cloud)" },
+      { label: "AWS", cat: "databases", highlight: "AWS" },
       { label: "FastAPI", cat: "backend", highlight: "FastAPI" },
       { label: "LangGraph", cat: "ai", highlight: "LangGraph & LangChain" },
       { label: "Gemini AI", cat: "ai", highlight: "Google Gemini API" },
@@ -500,11 +511,8 @@
       { label: "MongoDB", cat: "databases", highlight: "MongoDB" },
       { label: "FAISS RAG", cat: "ai", highlight: "FAISS & BM25 RAG" },
       { label: "Angular", cat: "frontend", highlight: "Angular" },
-      { label: "Express", cat: "backend", highlight: "Express.js" },
       { label: "Tailwind", cat: "frontend", highlight: "Tailwind CSS" },
-      { label: "C / C++", cat: "languages", highlight: "C / C++" },
-      { label: "Firebase", cat: "databases", highlight: "Firebase" },
-      { label: "MySQL", cat: "databases", highlight: "MySQL" }
+      { label: "Firebase", cat: "databases", highlight: "Firebase" }
     ];
 
     // Fibonacci sphere layout
@@ -1145,7 +1153,7 @@
         run: () => openProjectModal(p, btn)
       })),
       { title: "Toggle Dark / Light Theme", type: "Action", run: () => $("#themeToggle")?.click() },
-      { title: "Print / Save Resume PDF", type: "Action", run: () => window.print() },
+      { title: "Download Resume PDF (Devansh_Jani_Resume.pdf)", type: "Action", run: () => downloadResumePdf() },
       {
         title: "Copy Email (devansjani@gmail.com)",
         type: "Action",
@@ -1280,6 +1288,16 @@
     }, 2400);
   }
 
+  function downloadResumePdf() {
+    const link = document.createElement("a");
+    link.href = "./Devansh_Jani_Resume.pdf";
+    link.download = "Devansh_Jani_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    showToast("Downloading Devansh_Jani_Resume.pdf...");
+  }
+
   function initContactAndActions() {
     $$(".copy-btn").forEach((btn) => {
       btn.addEventListener("click", async () => {
@@ -1294,9 +1312,9 @@
       });
     });
 
-    [$("#printResumeBtn"), $("#mobilePrintBtn")].forEach((btn) => {
+    [$("#downloadResumeBtn"), $("#mobileDownloadResumeBtn")].forEach((btn) => {
       btn?.addEventListener("click", () => {
-        window.print();
+        showToast("Downloading Devansh_Jani_Resume.pdf...");
       });
     });
 
